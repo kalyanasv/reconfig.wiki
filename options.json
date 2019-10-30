@@ -5,9 +5,12 @@
     "category-1": "{{{subitems}}}\n"
   },
   "rules": {
-    "exclude": [],
+    "exclude": [
+      "Home.md",
+      "Random_Stuff.md"
+    ],
     "order": [
-      "Home.md"
+      null
     ]
   },
   "separator": ":-",
