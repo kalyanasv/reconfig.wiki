@@ -7,11 +7,12 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md",
-      "Random_Stuff.md"
+      "Random_Stuff.md",
+      "New-Stuff.md",
+      null
     ]
   },
-  "separator": ":",
+  "separator": ":-",
   "linkTemplate": "./%s",
   "menuFile": "_Sidebar.md",
   "multilang": false,
